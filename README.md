@@ -20,19 +20,10 @@ The repository is organized into four main directories and a root README file:
 
 - cpp/main.cpp: C++17 source code implementing sequential file reading using RAII.
 
-- java/TextAnalyzer.java: Java source code implementing sequential file reading using try-with-resources.
+- java/main.java: Java source code implementing sequential file reading using try-with-resources.
 
-- tests/: Directory containing sample text files for test cases T1 through T6:
 
-  * tests/valid1.txt (valid text file 1)
-
-  * tests/valid2.txt (valid text file 2)
-
-  * tests/with_error.txt (text file containing the #ERRO# marker)
-
-  * tests/empty.txt (empty text file)
-
-- relatorio/relatorio.pdf: Complete technical report in PDF format.
+- relatorio.pdf: Complete technical report in PDF format.
 
 - README.md (or README.txt): Compilation, execution, and testing instructions.
 
